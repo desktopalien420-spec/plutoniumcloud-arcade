@@ -24,6 +24,13 @@ Deployment URL candidates:
 - `https://arcade.plutoniumcloud.com/privacy-policy.html` (custom domain, recommended for Play)
 - `https://desktopalien420-spec.github.io/plutoniumcloud-arcade/privacy-policy.html` (GitHub Pages default URL)
 
+## Live deployment
+
+- Repo: `desktopalien420-spec/plutoniumcloud-arcade` (public, GitHub Pages, HTTPS enforced)
+- Policy URL (verified 200, no login, 18 Dec 2026):
+  `https://desktopalien420-spec.github.io/plutoniumcloud-arcade/privacy-policy.html`
+- Landing page: `https://desktopalien420-spec.github.io/plutoniumcloud-arcade/`
+
 ## Hosting choice
 
 Recommended: **GitHub Pages** — free, HTTPS managed, CDN-backed, nothing to patch, and no DNS record
