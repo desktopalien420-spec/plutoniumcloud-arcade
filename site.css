@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+  --page: #0c1020;
+  --card: #151b30;
+  --ink: #f7f4ea;
+  --muted: #bcc5dd;
+  --line: #38405a;
+  --gold: #ffd17b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 1.075rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+header, main, footer { width: min(44rem, 90%); margin: auto; }
+header, footer, nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: center; }
+header, footer { justify-content: space-between; padding: 1.5rem 0; font-size: .96rem; }
+header { border-bottom: 1px solid var(--line); }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-bottom: 3rem; }
+main { padding-top: clamp(2rem, 6vw, 4rem); }
+a { color: #98d9ff; text-underline-offset: .2em; }
+a:hover, a:focus-visible { color: var(--gold); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+.studio { font-weight: 800; text-decoration: none; color: var(--ink); font-size: 1.15rem; }
+.studio::before { content: ""; display: inline-block; width: .25em; height: .25em; margin: 0 .95em .24em .38em; background: var(--gold); box-shadow: .25em 0 var(--gold), -.25em 0 var(--gold), 0 .25em var(--gold), 0 -.25em var(--gold); }
+h1, h2, h3 { text-wrap: balance; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); margin: 0 0 1rem; letter-spacing: -.035em; }
+h2 { margin: 2.2rem 0 .65rem; font-size: 1.45rem; }
+p, ul { margin: .65rem 0 1rem; }
+ul { padding-left: 1.35rem; }
+li { margin-bottom: .6rem; }
+li::marker { color: var(--gold); }
+.meta, footer { color: var(--muted); }
+.label { color: var(--gold); font: bold .9rem/1.4 monospace; letter-spacing: .12em; text-transform: uppercase; margin-top: 0; }
+.panel { margin: 1.7rem 0; padding: clamp(1rem, 4vw, 1.6rem); background: var(--card); border: 1px solid var(--line); border-radius: .65rem; }
+.panel h2 { margin-top: 0; }
+.panel > :last-child { margin-bottom: 0; }
+.panel a { font-weight: 650; }
+.featured { border-top: 3px solid var(--gold); }
+@media print {
+  :root { --ink: black; --page: white; --card: white; --muted: #333; --gold: black; --line: #aaa; }
+  a { color: black; }
+}

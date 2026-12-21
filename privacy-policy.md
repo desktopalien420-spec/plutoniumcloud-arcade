@@ -1,8 +1,10 @@
 # Privacy Policy — Coffee, 3D Fighter, and Protect my Bike!
 
-**Last updated: 18 December 2026**
+**Last updated: 20 December 2026**
 
-Plutonium Cloud Arcade ("we", "us") publishes three Android games:
+Playing Last Light? Read the separate [Last Light privacy policy](last-light-privacy.html).
+
+Plutonium Arcade ("we", "us") publishes the following Android games covered by this policy:
 
 - **Coffee** — package `com.plutoniumcloud.mug`
 - **3D Fighter** — package `com.plutoniumcloud.fighter`
@@ -123,5 +125,5 @@ to use the Games after an update means you accept the updated policy.
 
 ## Contact
 
-Plutonium Cloud Arcade
+Plutonium Arcade
 Email: **adrian@plutoniumcloud.com**
