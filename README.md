@@ -80,9 +80,12 @@ following as release tasks, not proof of Play approval.
   These copies are from the official [Godot 4.8 stable source](https://github.com/godotengine/godot/tree/4.8-stable).
   Refresh when changing engine versions. Include any other Android plugin,
   SDK or library notices required by the final dependency set.
-- The studio confirmed owned or licensed astronaut inputs, ownership of
-  both soundtrack recordings and compositions, and no additional mandatory
-  credits for these assets. Keep source licenses, purchase records and
+- [Astronaut by Jungle Jim](https://sketchfab.com/3d-models/astronaut-by-jungle-jim-c775a977606a4e4e990afe783c6bc845)
+  is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the
+  [model attribution and adaptation notice](last-light-licenses.html#astronaut)
+  in the release credits and credit the model in promotions using the sprites.
+  The studio confirmed rights to the animation inputs and ownership of
+  both soundtrack recordings and compositions. Keep source licenses and
   ownership evidence privately. Rendering software alone does not grant
   underlying model rights. Verify any restrictions on raw source archives,
   external promotion, third-party video or audio tools independently.
